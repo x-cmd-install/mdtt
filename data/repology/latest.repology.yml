@@ -34,3 +34,27 @@
     - olgeni@freebsd.org
   categories:
     - textproc
+- repo: vaur
+  srcname: mdtt
+  binname: mdtt
+  visiblename: mdtt
+  version: 0.3.1
+  origversion: 0.3.1-1
+  status: newest
+  summary: A TUI for Markdown files with VIM-like keybindings
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: mdtt-bin
+  binname: mdtt-bin
+  visiblename: mdtt-bin
+  version: 0.3.1
+  origversion: 0.3.1-1
+  status: newest
+  summary: Markdown Table Editor TUI
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
